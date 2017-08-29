@@ -1,6 +1,4 @@
-Lieber **Michael**,
-
-herzlich willkommen zum IT-Recruiting wiki!
+Herzlich willkommen zum IT-Recruiting wiki!
 
 Im Rahmen eines zweiten Gesprächs möchten wir uns noch intensiver mit Dir austauschen.
 Wir möchten Dich im Hinblick auf Deine Arbeits- und Herangehensweise, sowie Deine fachlichen Kenntnisse zu Fragestellungen aus Deinem Aufgabenbereich umfassend kennenlernen. Daher erhältst Du hiermit eine Fallstudie mit der Bitte, diese für unser Skype-Gespräch vorzubereiten.
